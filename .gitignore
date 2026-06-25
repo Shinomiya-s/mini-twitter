@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build output
+client/dist/
+server/dist/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Database (匹配所有层级的 SQLite 数据库及附属文件)
+**/*.db
+**/*.db-journal
+**/*.db-wal
+**/*.db-shm
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE & AI tools
+.vscode/
+.idea/
+*.swp
+*.swo
+.claude/
+
+# Logs
+*.log
+logs/
+
+# Temp
+tmp/
+cache/
